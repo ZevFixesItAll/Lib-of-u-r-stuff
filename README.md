@@ -1,1 +1,1 @@
-# Lib-of-u-r-stuff
+Lib of your stuff is really my whole harted way i put my projects together, i want you to have that 2 thanks for helping me in all of my projects,GitHub coomunity,I wish to see all that is next in u r path and mine! 
